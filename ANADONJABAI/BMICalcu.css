@@ -1,0 +1,102 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Prevents card from touching edges on mobile */
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; /* Limits size on desktop */
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+div {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-size: 16px; /* Prevents iOS auto-zoom on focus */
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:active {
+    transform: scale(0.98); /* Tactile feel for mobile taps */
+}
+
+#output {
+    margin-top: 25px;
+    min-height: 50px;
+    line-height: 1.5;
+}
+
+/* Responsiveness Rules */
+
+/* Tablets (Portrait) */
+@media (max-width: 768px) {
+    .container {
+        max-width: 350px;
+    }
+}
+
+/* Cellphones */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start; /* Moves card up slightly on small screens */
+        padding-top: 40px;
+    }
+    
+    .container {
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
